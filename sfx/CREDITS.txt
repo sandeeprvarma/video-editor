@@ -1,0 +1,9 @@
+These sound effects were synthesized from scratch for this workspace
+(generator: notes/scripts/make_sfx.py). No third-party audio is used, so you
+can use them anywhere with no attribution or license required.
+
+whoosh_fast / whoosh_soft / whoosh_down / whoosh_reverse_swell  - transitions
+pop_1 / pop_2_high / pop_3_low                                    - text or element pop-ins
+click_1 / click_2_soft / click_3_double                           - UI, cursor, cuts
+ding_1 / ding_2_high / ding_3_notification                        - highlights, reveals
+All files: 48 kHz stereo WAV, peak -1 dBFS (turn them down in the mix to taste).

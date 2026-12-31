@@ -1,0 +1,39 @@
+.DS_Store
+__pycache__/
+
+# setup.sh installs these on each computer
+/tools/bin/
+/tools/sound-env/
+.venv/
+node_modules/
+
+# HyperFrames caches
+.hyperframes/
+.transcode-cache/
+/hf-reel/
+
+# THIS REPO IS PUBLIC. Footage, finished videos, voice recordings and
+# reference videos stay on the computer.
+/raw-videos/**
+/reference/**
+/assets/renders/**
+!/raw-videos/**/
+!/reference/**/
+!/assets/renders/**/
+!.gitkeep
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM]4[vV]
+*.[wW][eE][bB][mM]
+*.[mM][kK][vV]
+/notes/videos/**/*.[jJ][pP][gG]
+/notes/videos/**/*.[jJ][pP][eE][gG]
+/notes/videos/**/*.[pP][nN][gG]
+/notes/videos/**/project/assets/*.wav
+
+# Skills made by other people: install them from their own source
+/.claude/skills/
+
+# Private settings
+.env*
+.claude/settings.local.json
