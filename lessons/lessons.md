@@ -6,6 +6,7 @@ Read before every edit. Newest first in each list. Only the user's own feedback 
 
 | Date | What the user said | Rule |
 |---|---|---|
+| 2027-01-01 | Restrict Google Drive to one folder and don't sync the rest | Use only `Raw Videos` in Drive; details in `notes/settings.md`, section 9 |
 | 2027-01-01 | Never push secrets, credentials or personal details; review each time before commit and push | Read the changes before every commit and push, and never skip `tools/check_private.sh` |
 | 2027-01-01 | The video "seems blurry" | Check the raw file's resolution and bitrate first and say if it is a small or compressed copy. Use the sharper picture and export settings in `notes/settings.md`, and avoid big zooms on a low-resolution raw |
 | 2027-01-01 | Keep all settings, rules and learnings in .md files | Technical values go in `notes/settings.md`, feedback here, look in the style guide. Update them in the same turn |

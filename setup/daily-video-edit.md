@@ -7,7 +7,8 @@ Check for new raw videos and edit them in the user's style.
 
 Project folder: {{PROJECT_FOLDER}}
 
-1. List the video files (mp4, mov, m4v) in raw-videos/short/, raw-videos/long/ and raw-videos/ itself. A video directly in raw-videos/ counts as short if it is vertical, otherwise long. A video is finished if assets/renders/<short or long>/<video-name>/<video-name>.mp4 exists. If there are no unfinished videos, say "No new videos" in one line and stop. Do nothing else.
+0. Run `tools/fetch_uploads.sh` from the project folder. It copies new videos from Google Drive ("Raw Videos") into raw-videos/. If it reports a problem, mention it in the summary and carry on with the videos already here. Never change or delete anything in Google Drive.
+1. List the video files (mp4, mov, m4v) in raw-videos/short/, raw-videos/long/ and raw-videos/ itself. A video directly in raw-videos/ counts as short if it is vertical, otherwise long. A video is finished if assets/renders/<short or long>/<video-name>/ contains <video-name>.mp4 or any later version such as <video-name>-v3.mp4 (the user may delete older versions). If there are no unfinished videos and no upload problem, say "No new videos" in one line and stop. Do nothing else.
 2. Skip a file that is still being copied (its size changes over 10 seconds) and say so.
 3. If notes/videos/<short or long>/<video-name>/captions.md exists and is marked "WAITING FOR OK", that video was already prepared. Do not redo it or render it. Remind the user in one line that its captions need their OK, and move on.
 4. For a long video, if notes/style-guide-long.md does not exist, do not edit it. Say in one line that long-form references are needed in reference/long/ first.

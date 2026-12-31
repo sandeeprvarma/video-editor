@@ -16,7 +16,7 @@ My workspace for editing shorts and long-form videos with Claude. Claude follows
 
 ## Workflow
 
-1. Put a video in `raw-videos/short/` or `raw-videos/long/`, then tell Claude, or wait for the daily 5 pm check.
+1. Put a video in `raw-videos/short/` or `raw-videos/long/`, or upload it from anywhere to `Raw Videos/short` or `Raw Videos/long` in Google Drive. Then tell Claude, or wait for the daily 5 pm check.
 2. For Hinglish videos, approve the English caption lines.
 3. Watch the finished video and say what to change. Claude fixes it and records the lesson.
 

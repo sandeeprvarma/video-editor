@@ -14,7 +14,7 @@ A video placed directly in `raw-videos/` counts as short if it is vertical, othe
 
 ## When there is a new video
 
-At the start of a session, and whenever I mention a new video, look for raw videos with no finished edit. Edit each one without waiting for more instructions. If a file is still being copied (its size is changing), wait.
+At the start of a session, and whenever I mention a new video, run `tools/fetch_uploads.sh` (copies my phone uploads from Google Drive), then look for raw videos with no finished edit. Edit each one without waiting for more instructions. If a file is still being copied (its size is changing), wait.
 
 **Long-form:** until `notes/style-guide-long.md` exists, don't edit long videos. When I add references to `reference/long/`, study them the way the shorts were studied and write that guide first. Don't apply the shorts guide to long videos.
 

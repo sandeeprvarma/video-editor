@@ -97,7 +97,15 @@ Make them with `tools/sound-env/bin/earshot make --sound <id> --mono -o <file.wa
 - Instagram: turn on the "upload at highest quality" option in its media quality settings (menu names can change).
 - YouTube: a new upload looks soft until the HD version finishes processing.
 
-## 9. Tools
+## 9. Uploading raw videos from my phone
+
+- Google Drive folder `Raw Videos`, with `short` and `long` inside. `tools/fetch_uploads.sh` copies new videos to `raw-videos/` at the 5 pm check, or when I mention a new video.
+- **Only the `Raw Videos` folder may be used.** Never open, list, search or copy anything else in Google Drive. Keep the Drive app on "Stream files", never "Mirror files", with no computer folders backed up.
+- It never deletes from Drive and never replaces a raw video. Two different videos with the same name: rename one in Drive.
+- Upload the original: Photos > Share > Save to Files, or the Drive app. Never through WhatsApp.
+- Tailscale is not used: its servers could not be reached (checked 2027-01-01).
+
+## 10. Tools
 
 | Tool | For | Where |
 |---|---|---|
@@ -106,6 +114,7 @@ Make them with `tools/sound-env/bin/earshot make --sound <id> --mono -o <file.wa
 | Whisper | Speech to text | Homebrew |
 | DeepFilterNet 0.5.6 | Noise removal | `tools/bin/deep-filter` |
 | earshot | Sound effects | `tools/sound-env/` |
+| Google Drive | Phone uploads | Mac app |
 | gitleaks | Finds secrets before a commit or push | Homebrew, run by `tools/check_private.sh` |
 
 Claude may install or build free tools that save time or tokens, keeps them in `tools/`, and tells me what was added.
