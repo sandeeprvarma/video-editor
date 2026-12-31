@@ -97,11 +97,13 @@ Make them with `tools/sound-env/bin/earshot make --sound <id> --mono -o <file.wa
 - Instagram: turn on the "upload at highest quality" option in its media quality settings (menu names can change).
 - YouTube: a new upload looks soft until the HD version finishes processing.
 
-## 9. Uploading raw videos from my phone
+## 9. Google Drive: raw uploads and finished videos
 
 - Google Drive folder `Raw Videos`, with `short` and `long` inside. `tools/fetch_uploads.sh` copies new videos to `raw-videos/` at the 5 pm check, or when I mention a new video.
 - **Only the `Raw Videos` folder may be used.** Never open, list, search or copy anything else in Google Drive. Keep the Drive app on "Stream files", never "Mirror files", with no computer folders backed up.
 - It never deletes from Drive and never replaces a raw video. Two different videos with the same name: rename one in Drive.
+- Finished videos go to `Raw Videos/finished/short` or `/long` with `tools/send_finished.sh`, once each. `.sent-to-drive` (this computer only) lists what was sent, so files I delete later are not sent or edited again. Keep that file when cleaning up.
+- I do the clean-up. Never delete raw or finished videos, here or in Drive, unless I ask.
 - Upload the original: Photos > Share > Save to Files, or the Drive app. Never through WhatsApp.
 - Tailscale is not used: its servers could not be reached (checked 2027-01-01).
 

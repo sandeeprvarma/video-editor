@@ -14,7 +14,7 @@ A video placed directly in `raw-videos/` counts as short if it is vertical, othe
 
 ## When there is a new video
 
-At the start of a session, and whenever I mention a new video, run `tools/fetch_uploads.sh` (copies my phone uploads from Google Drive), then look for raw videos with no finished edit. Edit each one without waiting for more instructions. If a file is still being copied (its size is changing), wait.
+At the start of a session, and whenever I mention a new video, run `tools/fetch_uploads.sh` (copies my phone uploads from Google Drive), then look for raw videos with no finished edit (a video listed in `.sent-to-drive` is finished, even if I deleted its files). Edit each one without waiting for more instructions. If a file is still being copied (its size is changing), wait.
 
 **Long-form:** until `notes/style-guide-long.md` exists, don't edit long videos. When I add references to `reference/long/`, study them the way the shorts were studied and write that guide first. Don't apply the shorts guide to long videos.
 
@@ -25,7 +25,7 @@ At the start of a session, and whenever I mention a new video, run `tools/fetch_
 5. For Hinglish: Roman Hinglish captions for the hook, then short English. **Show me the English caption lines and wait for my OK before the final render.** Save them in `captions.md` marked `WAITING FOR OK`; change that to `APPROVED` when I agree. The daily 5 pm task (`daily-video-edit`) uses the same file, so don't restart a video that is waiting.
 6. Build the cards and motion from scratch (HyperFrames by default). Aim for a polished, engaging edit: a moving hook, a visual for every point, and the pacing in the style guide.
 7. Look at frames from every scene before calling it done: captions clear of the face, no typos, no overlaps, sound in sync. Fix, then run the style guide's checklist and check every lesson that applies.
-8. Save the video as `<video-name>.mp4` in its finished folder, and list where every item came from in `sources.md`.
+8. Save the video as `<video-name>.mp4` in its finished folder, and list where every item came from in `sources.md`. Then run `tools/send_finished.sh`, which copies it to Google Drive for me to download. Do the same for every new version.
 
 ## Learning from my feedback
 
