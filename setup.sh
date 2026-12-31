@@ -12,15 +12,17 @@ have() { command -v "$1" >/dev/null 2>&1; }
 say() { printf '\n== %s\n' "$1"; }
 
 install_all() {
-  say "Programs (ffmpeg, Whisper, Node, uv, yt-dlp)"
+  say "Programs (ffmpeg, Whisper, Node, uv, yt-dlp, gitleaks)"
   local missing=() pair
-  for pair in ffmpeg:ffmpeg whisper:openai-whisper node:node uv:uv yt-dlp:yt-dlp; do
+  for pair in ffmpeg:ffmpeg whisper:openai-whisper node:node uv:uv yt-dlp:yt-dlp gitleaks:gitleaks; do
     have "${pair%%:*}" || missing+=("${pair##*:}")
   done
   if ((${#missing[@]})); then
     have brew || { echo "Missing: ${missing[*]}. Install Homebrew from https://brew.sh (Mac or Linux), then run this again."; exit 1; }
     brew install "${missing[@]}"
   else echo "already installed"; fi
+
+  git config core.hooksPath tools/hooks   # private-details check before every commit and push
 
   say "Noise remover (DeepFilterNet $DF_VERSION)"
   if [[ -x $DF ]]; then echo "already installed"; else
@@ -67,7 +69,7 @@ install_all() {
 check_all() {
   say "Test"
   local bad=0 c
-  for c in ffmpeg whisper node uv yt-dlp; do have "$c" && echo "ok    $c" || { echo "MISSING $c"; bad=1; }; done
+  for c in ffmpeg whisper node uv yt-dlp gitleaks; do have "$c" && echo "ok    $c" || { echo "MISSING $c"; bad=1; }; done
   t=$(mktemp -d); trap 'rm -rf "${t:-}"' EXIT
   ffmpeg -v error -f lavfi -i "sine=440:d=2,volume=0.3" -f lavfi -i "anoisesrc=d=2:a=0.01" -filter_complex amix "$t/in.wav"
   if python3 tools/clean_voice.py "$t/in.wav" "$t/out.wav" >/dev/null; then echo "ok    voice cleaning"; else echo "FAILED voice cleaning"; bad=1; fi

@@ -51,4 +51,4 @@ Use another style only when I ask for one, for that video only. The `lemo-opusca
 
 ## GitHub
 
-The repo is **public**. Never commit footage, finished videos, voice recordings, frames showing my face, reference videos, other people's skills, my email or private details. `.gitignore` blocks most of these: don't force-add past it. Before each push, list the files that will become public and check them. Commit with the GitHub no-reply email already set in this repo.
+The repo is **public**. Never commit footage, finished videos, voice recordings, frames showing my face, reference videos, other people's skills, my email or private details. `.gitignore` blocks most of these: don't force-add past it. **Before every commit and every push,** read the changes (`git diff --cached`), list the files that will become public, and look for secrets, credentials and personal details. `tools/check_private.sh` also runs by itself each time. If it blocks something, fix the cause: never skip it with `--no-verify`. Commit with the GitHub no-reply email already set in this repo.

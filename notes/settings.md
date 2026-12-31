@@ -106,5 +106,6 @@ Make them with `tools/sound-env/bin/earshot make --sound <id> --mono -o <file.wa
 | Whisper | Speech to text | Homebrew |
 | DeepFilterNet 0.5.6 | Noise removal | `tools/bin/deep-filter` |
 | earshot | Sound effects | `tools/sound-env/` |
+| gitleaks | Finds secrets before a commit or push | Homebrew, run by `tools/check_private.sh` |
 
 Claude may install or build free tools that save time or tokens, keeps them in `tools/`, and tells me what was added.

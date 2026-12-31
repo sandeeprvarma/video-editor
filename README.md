@@ -44,4 +44,6 @@ You need a Mac or Linux computer ([WSL](https://learn.microsoft.com/windows/wsl/
 - Reference videos: `reference/`. They are other creators' work.
 - Extra skills made by other people: `.claude/skills/`. The editing workflow does not need them.
 
+**Privacy check:** `tools/check_private.sh` runs before every commit and push, and blocks secrets, personal details and footage. Put extra private words (phone number, full name) in a file called `.private-words`, one per line; it stays on your computer. On a new computer, first set the GitHub no-reply email with `git config user.email`.
+
 **Keeping computers in sync:** ask Claude to commit and push after a video or new lesson, and to pull before starting on the other computer.
